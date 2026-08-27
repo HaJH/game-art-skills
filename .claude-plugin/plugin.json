@@ -1,0 +1,10 @@
+{
+  "name": "game-art",
+  "description": "Advisor and cookbook skills for game art authoring: Unreal materials and Niagara, VFX recipes, Substance 3D Designer procedural textures, and Stable Diffusion / ComfyUI image generation.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Jeonghyeon Ha"
+  },
+  "homepage": "https://github.com/HaJH/game-art-skills",
+  "repository": "https://github.com/HaJH/game-art-skills"
+}
