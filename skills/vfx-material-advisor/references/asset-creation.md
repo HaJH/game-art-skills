@@ -144,12 +144,12 @@ File > Export > FBX:
 
 ## substance — 옮겨감
 
-Substance Designer 안에서 텍스처를 **어떻게 만드는가**는 `/procedural-texture-advisor` 로
+Substance Designer 안에서 텍스처를 **어떻게 만드는가**는 `/game-art:procedural-texture-advisor` 로
 옮겼다. 노이즈 선택, 채널 팩킹, 플립북, 플로우맵을 포함해 절차적 텍스처 제작 전반을 다룬다.
 
 ```
-/procedural-texture-advisor noise
-/procedural-texture-advisor channel-pack
-/procedural-texture-advisor flipbook
-/procedural-texture-advisor flowmap
+/game-art:procedural-texture-advisor noise
+/game-art:procedural-texture-advisor channel-pack
+/game-art:procedural-texture-advisor flipbook
+/game-art:procedural-texture-advisor flowmap
 ```

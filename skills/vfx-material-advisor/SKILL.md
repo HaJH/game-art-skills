@@ -9,7 +9,7 @@ description: >
   (Blender mesh/UV/vertex color),
   and shader math/algorithm reference (noise, SDF, UV manipulation, easing, dissolve,
   fresnel, flowmap, plus curated external shader resources).
-  Use /vfx-material-advisor <topic> to look up a specific topic.
+  Use /game-art:vfx-material-advisor <topic> to look up a specific topic.
 ---
 
 # VFX & Material Design Advisor
@@ -29,8 +29,8 @@ UE5 머티리얼/나이아가라 구조 설계 및 최적화 조언 레퍼런스
 
 ## Usage
 
-`/vfx-material-advisor <topic>` — look up a specific topic.
-`/vfx-material-advisor` — show available topics.
+`/game-art:vfx-material-advisor <topic>` — look up a specific topic.
+`/game-art:vfx-material-advisor` — show available topics.
 
 ## Topics
 
@@ -66,7 +66,7 @@ If `$ARGUMENTS` is empty, display this topic list and stop:
 
 == Asset Creation ==
   blender        - Blender 이펙트 메시/UV/버텍스컬러 제작 가이드
-                   Substance Designer 텍스처 제작은 /procedural-texture-advisor
+                   Substance Designer 텍스처 제작은 /game-art:procedural-texture-advisor
 
 == Integration ==
   asset-mgmt     - DeveloperSettings + TSoftObjectPtr 에셋 관리 패턴
@@ -143,6 +143,6 @@ Use Grep to find real usage in the current project's `Source/` directory. Show 2
 - [Common mistakes for this topic]
 
 ### Related
-- <related-topic-1> (`/vfx-material-advisor topic1`)
-- <related-topic-2> (`/vfx-material-advisor topic2`)
+- <related-topic-1> (`/game-art:vfx-material-advisor topic1`)
+- <related-topic-2> (`/game-art:vfx-material-advisor topic2`)
 ```

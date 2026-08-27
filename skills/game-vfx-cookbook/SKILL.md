@@ -7,7 +7,7 @@ description: >
   beam, charge disc, flowmap), environment effects (fog, rain, water),
   UI glitch/transition effects. Provides step-by-step recipes with node setups
   and implementation notes.
-  Use /game-vfx-cookbook <category> to look up a specific category.
+  Use /game-art:game-vfx-cookbook <category> to look up a specific category.
 ---
 
 # Game VFX Cookbook
@@ -27,8 +27,8 @@ description: >
 
 ## Usage
 
-`/game-vfx-cookbook <category>` — look up a specific category.
-`/game-vfx-cookbook` — show available categories.
+`/game-art:game-vfx-cookbook <category>` — look up a specific category.
+`/game-art:game-vfx-cookbook` — show available categories.
 
 ## Topics
 

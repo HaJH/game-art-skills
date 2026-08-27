@@ -72,7 +72,7 @@ Directional Light:
 
 **구현 방법 2 (머티리얼 기반):**
 ```
-머티리얼에 Fresnel 효과 추가 (/game-vfx-cookbook material 참조)
+머티리얼에 Fresnel 효과 추가 (/game-art:game-vfx-cookbook material 참조)
 장점: 라이트 방향 무관, 항상 일관된 윤곽
 단점: 실제 라이팅과 무관한 인위적 느낌
 ```

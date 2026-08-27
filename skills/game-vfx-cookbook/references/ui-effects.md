@@ -114,7 +114,7 @@ ArenaEffectManager 패턴:
   - FVector4 배열로 (위치XYZ, 데미지값) 전달
   - W값 부호로 일반/크리티컬 구분
   - Niagara에서 숫자 렌더링 + 상승 + 페이드
-  (/vfx-material-advisor niagara-data 참조)
+  (/game-art:vfx-material-advisor niagara-data 참조)
 ```
 
 **구현 방법 2 (UMG Widget):**

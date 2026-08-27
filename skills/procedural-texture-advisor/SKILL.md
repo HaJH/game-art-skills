@@ -8,7 +8,7 @@ description: >
   Pixel Processor logic, graph cost, and export settings. Also use when a Substance node
   name, its colour/grayscale variant, or whether a node exists at all is in question.
   Not for Stable Diffusion or ComfyUI image generation. Use
-  /procedural-texture-advisor <topic> to look up a specific topic.
+  /game-art:procedural-texture-advisor <topic> to look up a specific topic.
 ---
 
 # Procedural Texture Advisor
@@ -24,17 +24,17 @@ Substance 3D Designer 안에서 절차적 텍스처를 **어떻게 만드는가*
 | 하려는 것 | 갈 곳 |
 |---|---|
 | 노드 배선을 **그림으로** 보여주기 (3노드 이상) | `/node-graph:substance-graph` |
-| UE 머티리얼·나이아가라 **설계 판단** | `/vfx-material-advisor` |
-| UE 안에서 이펙트 **레시피** | `/game-vfx-cookbook` |
-| Stable Diffusion·ComfyUI 이미지 생성 | `/comfyui-advisor` |
+| UE 머티리얼·나이아가라 **설계 판단** | `/game-art:vfx-material-advisor` |
+| UE 안에서 이펙트 **레시피** | `/game-art:game-vfx-cookbook` |
+| Stable Diffusion·ComfyUI 이미지 생성 | `/game-art:comfyui-advisor` |
 
 노드 배선을 산문으로 풀면 틀린다 — 없는 노드를 지어내거나, 색/그레이스케일 변종을 잘못 고르거나,
 입력 이름을 빠뜨린다. 배선 자체가 답이어야 하는 순간에는 그래프 스킬로 넘긴다.
 
 ## Usage
 
-`/procedural-texture-advisor <topic>` — 토픽 조회.
-`/procedural-texture-advisor` — 토픽 목록 출력.
+`/game-art:procedural-texture-advisor <topic>` — 토픽 조회.
+`/game-art:procedural-texture-advisor` — 토픽 목록 출력.
 
 ## Topics
 
@@ -165,7 +165,7 @@ awk -F'\t' -v n=NAME 'tolower($1)==tolower(n)' io-index.txt
 - [이 토픽에서 자주 틀리는 것]
 
 ### 관련
-- <토픽> (`/procedural-texture-advisor <토픽>`)
+- <토픽> (`/game-art:procedural-texture-advisor <토픽>`)
 ```
 
 ## 흔한 실수
